@@ -2,12 +2,4 @@
 
 ## GitHub configuration
 
-To set up your new GitHub repository, follow these steps:
-
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
-
-After following the steps above, you can remove this section from the README file.
+This is a repository to track my work through the natural numbers game. It is important to note that the way this has been constructed may not directly work as solutions to the web game, as there are distinct differences between running it locally and running it one the server. For example the server does not require you to import the given axioms, nor specify the use of natural numbers, but does require you to add rfl.
