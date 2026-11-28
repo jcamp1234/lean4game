@@ -12,5 +12,5 @@ theorem two_eq_succ_one : 2 = succ (1) := by
 theorem one_eq_succ_zero : 1 = succ (0) := by
   rfl
 
-theorem add_succ (m n : Nat) : m + succ n = succ (m + n) := by
-  rfl
+--theorem add_succ (m n : Nat) : m + succ n = succ (m + n) := by
+  --rfl
