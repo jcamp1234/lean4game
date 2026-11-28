@@ -16,3 +16,7 @@ rev = "v4.37.0-rc1"
 
 [[lean_lib]]
 name = "NaturalNumbersGame"
+
+[[lean_lib]]
+name = "Tools_Given"
+globs = ["Tools_Given.+"]
